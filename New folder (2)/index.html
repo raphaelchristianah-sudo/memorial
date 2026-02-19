@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Celebration of Life | John Doe</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: linear-gradient(to bottom, #111822, #1c2331);
+    color: #e5e5e5;
+    line-height: 1.9;
+}
+
+/* ===== Header ===== */
+header {
+    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+                url('https://images.unsplash.com/photo-1490730141103-6cac27aaab94');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+}
+
+header h1 {
+    font-size: 44px;
+    margin-bottom: 10px;
+    color: #f5d27a;
+    letter-spacing: 2px;
+}
+
+header h2 {
+    font-weight: normal;
+    margin-top: 0;
+    color: #ddd;
+}
+
+/* Candle Glow Effect */
+.candle-glow {
+    width: 8px;
+    height: 8px;
+    background: #f5d27a;
+    border-radius: 50%;
+    position: absolute;
+    box-shadow: 0 0 25px 10px rgba(245,210,122,0.6);
+    animation: flicker 2s infinite alternate;
+}
+
+.candle-left { top: 30px; left: 20%; }
+.candle-right { top: 30px; right: 20%; }
+
+@keyframes flicker {
+    from { opacity: 0.8; }
+    to { opacity: 1; }
+}
+
+/* ===== Navigation ===== */
+nav {
+    background: #0f141d;
+    text-align: center;
+    padding: 14px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.5);
+}
+
+nav a {
+    color: #cbb26a;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* ===== Sections ===== */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 50px;
+    background: #1a1f2b;
+    border-radius: 8px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.6);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #f5d27a;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Hymns */
+.hymn-title {
+    margin-top: 35px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #d8c07a;
+}
+
+.lyrics {
+    white-space: pre-line;
+    margin-top: 10px;
+    color: #d0d0d0;
+}
+
+/* Footer */
+.footer {
+    background: #0f141d;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+    color: #aaa;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* Mobile */
+@media(max-width: 600px){
+    section {
+        padding: 30px;
+    }
+    header {
+        padding: 70px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="candle-glow candle-left"></div>
+    <div class="candle-glow candle-right"></div>
+
+    <h1>In Loving Memory</h1>
+    <h2>Mr. John Doe</h2>
+    <p>12 March 1955 – 5 February 2026</p>
+</header>
+
+<nav>
+    <a href="#bio">Biography</a>
+    <a href="#service">Order of Service</a>
+    <a href="#hymns">Hymns</a>
+    <a href="#venue">Venue</a>
+    <a href="#lyrics">Hymn Lyrics</a>
+</nav>
+
+<section id="bio">
+    <h2>Autobiography</h2>
+    <p>
+        John Doe was born in 1955 in Springfield. He was a devoted husband,
+        father, grandfather, and friend. He dedicated his life to serving
+        his community and spreading kindness wherever he went.
+    </p>
+    <p>
+        A respected businessman and mentor, John loved music, gardening,
+        and guiding young people toward a brighter future. His compassion,
+        wisdom, and unwavering faith will remain in our hearts forever.
+    </p>
+</section>
+
+<section id="service">
+    <h2>Order of Service</h2>
+    <ul>
+        <li>Processional Hymn</li>
+        <li>Opening Prayer</li>
+        <li>Scripture Reading</li>
+        <li>Tributes</li>
+        <li>Sermon</li>
+        <li>Closing Hymn</li>
+        <li>Benediction</li>
+        <li>Interment</li>
+    </ul>
+</section>
+
+<section id="hymns">
+    <h2>Hymns</h2>
+    <p>Amazing Grace</p>
+    <p>It Is Well With My Soul</p>
+    <p>Great Is Thy Faithfulness</p>
+</section>
+
+<section id="venue">
+    <h2>Venue Details</h2>
+    <p><strong>St. Mark's Church</strong></p>
+    <p>123 Main Street, Springfield</p>
+    <p>Date: 15 February 2026</p>
+    <p>Time: 10:00 AM</p>
+</section>
+
+<section id="lyrics">
+    <h2>Hymn Lyrics</h2>
+
+    <div class="hymn-title">Amazing Grace</div>
+    <div class="lyrics">
+Amazing grace! How sweet the sound
+That saved a wretch like me!
+I once was lost, but now am found;
+Was blind, but now I see.
+
+’Twas grace that taught my heart to fear,
+And grace my fears relieved;
+How precious did that grace appear
+The hour I first believed.
+    </div>
+
+    <div class="hymn-title">It Is Well With My Soul</div>
+    <div class="lyrics">
+When peace like a river attendeth my way,
+When sorrows like sea billows roll;
+Whatever my lot, Thou hast taught me to say,
+"It is well, it is well with my soul."
+    </div>
+
+    <div class="hymn-title">Great Is Thy Faithfulness</div>
+    <div class="lyrics">
+Great is Thy faithfulness, O God my Father;
+There is no shadow of turning with Thee;
+Morning by morning new mercies I see.
+    </div>
+
+</section>
+
+<div class="footer">
+    “Those we love never truly leave us.”
+</div>
+
+</body>
+</html>
